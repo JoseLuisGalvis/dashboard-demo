@@ -1,4 +1,4 @@
-# Dashboard Estratégico TI — BNA 2026–2028
+# Dashboard Estratégico TI
 
 Aplicación web local construida con **Dash + Plotly**.  
 6 Pilares · 22 Objetivos Estratégicos (OTIs) · 43 KPIs · Datos Q1-2025 → Q1-2026
@@ -25,7 +25,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Abrí el navegador en: **http://localhost:8050**
+Abrí el navegador en: **http://localhost:8060**
 
 ---
 
